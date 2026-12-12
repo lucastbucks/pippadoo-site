@@ -1,9 +1,83 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pippadoo</title><link rel="stylesheet" href="style.css"></head>
-<body><main>
-<h1>Pippadoo</h1>
-<p class="muted">Balloon-popping games for babies and toddlers, for iPhone and iPad.</p>
-<p>Pop balloons, numbers, farm animals and letters, with gentle sounds and a friendly voice. Free forever, with no ads, no in-app purchases and no data collected.</p>
-<nav><a href="privacy.html">Privacy policy</a> · <a href="support.html">Support</a></nav>
-</main></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Four gentle balloon-popping games for babies and toddlers on iPhone and iPad.">
+  <meta name="theme-color" content="#fff8ec">
+  <title>Pippadoo · Balloon games for little fingers</title>
+  <link rel="icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header shell">
+    <a class="brand" href="index.html" aria-label="Pippadoo home">
+      <img src="assets/app-icon.png" width="40" height="40" alt="">
+      <span>Pippadoo</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#games">The games</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title"><img src="assets/wordmark.png" alt="Pippadoo" width="530" height="176" fetchpriority="high"></h1>
+        <p class="tagline">Pop, giggle, learn.</p>
+        <p class="intro">Four gentle balloon-popping games for babies and toddlers, with friendly voices and playful sounds.</p>
+        <a class="button" href="#games">Meet the games <span aria-hidden="true">↘</span></a>
+        <p class="platform">For iPhone and iPad</p>
+        <!-- Add the official App Store badge here when the listing is live. -->
+      </div>
+      <div class="hero-art">
+        <span class="spark spark-one" aria-hidden="true">✦</span>
+        <span class="spark spark-two" aria-hidden="true">✦</span>
+        <img class="float coral" src="assets/balloon-coral.png" alt="" width="177" height="260">
+        <img class="float mint" src="assets/balloon-mint.png" alt="" width="217" height="240">
+        <img class="float violet" src="assets/balloon-violet.png" alt="" width="205" height="260">
+        <img class="pip" src="assets/pip-cloud.png" alt="Pip, a smiling yellow felt chick, sits on a lilac cloud." width="540" height="540" fetchpriority="high">
+      </div>
+    </section>
+    <div class="promises">
+      <ul class="shell" aria-label="Pippadoo’s promises">
+        <li><span aria-hidden="true">♥</span> Free forever</li>
+        <li><span aria-hidden="true">✦</span> No ads</li>
+        <li><span aria-hidden="true">●</span> No data collected</li>
+      </ul>
+    </div>
+    <section id="games" class="games shell" aria-labelledby="games-title">
+      <h2 id="games-title">Pick a balloon to pop</h2>
+      <div class="game-grid">
+        <article class="game game-balloon">
+          <img src="assets/card-balloons.png" alt="" width="380" height="380" loading="lazy">
+          <h3>Balloon Pop</h3>
+          <p>Big, colorful balloons with a little pop in every tap.</p>
+        </article>
+        <article class="game game-number">
+          <img src="assets/card-numbers.png" alt="" width="380" height="380" loading="lazy">
+          <h3>Number Pop</h3>
+          <p>Hear the numbers zero to nine, one balloon at a time.</p>
+        </article>
+        <article class="game game-animal">
+          <img src="assets/card-animals.png" alt="" width="380" height="380" loading="lazy">
+          <h3>Animal Pop</h3>
+          <p>Meet eight farm friends and hear their names or calls.</p>
+        </article>
+        <article class="game game-letter">
+          <img src="assets/card-letters.png" alt="" width="380" height="380" loading="lazy">
+          <h3>Letter Pop</h3>
+          <p>Tap a balloon to hear its letter, all the way from A to Z.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>Made by Lucas.</p>
+      <nav aria-label="Footer"><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
